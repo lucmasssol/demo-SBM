@@ -1,0 +1,10 @@
+# Generated output
+sbm_graph.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
